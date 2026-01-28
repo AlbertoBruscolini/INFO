@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <a href="{{ url_for('main.index') }}">← Torna alla home</a>
+    <hr>
+    <h2>Archivio dei post</h2>
+    <ul>
+    {% for post in posts %} 
+        <li>
+            <a href="{{ url_for('main.post_detail', post_id=post['id']) }}">{{ post['title'] }}</a>
+            <small>(Scritto da <strong>{{ post['author_username'] }}</strong>)</small>
+        </li>
+    {% endfor %}
+    </ul>
+{% endblock %}
+

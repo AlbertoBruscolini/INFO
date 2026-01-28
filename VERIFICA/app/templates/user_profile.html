@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+    <a href="{{ url_for('main.index') }}">← Torna alla home</a>
+    <hr>
+    <h2>Profilo utente: {{ user['username'] }}</h2>
+    <p><strong>ID utente:</strong> {{ user['id'] }}</p>
+    <p><strong>Username:</strong> {{ user['username'] }}</p>
+    <!-- Aggiungi altre informazioni sul profilo utente qui -->
+    
+
+{% endblock %}
+
